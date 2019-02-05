@@ -1,1 +1,3 @@
-Documentation for Iteration1
+# Documentation for Iteration1
+- User and Developer documentation (Javadoc)
+- Installation, execution per use-case
