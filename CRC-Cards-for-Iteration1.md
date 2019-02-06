@@ -1,6 +1,5 @@
 ## Requirements
-- Infrastructure, Entity, Boundary, Controller classes
+- CRC cards for the current iteration
 
 ## Iteration1
-- Infrastructure layout
-- Entity, Boundary, Controller  per the given use-uses
+- Login and user registration
