@@ -1,7 +1,5 @@
 ## Requirements
-- User and developer documentation (Javadoc)
-- Installation, execution per use-case
+- Hibernate or JDBC, separation fo controller, and boundary classes
 
 ## Iteration1
-- Developer documentation, partially
-- Set-up and execution per the given use-uses
+- Set-up and execution per the given use-uses: Login, User registration
