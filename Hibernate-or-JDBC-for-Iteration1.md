@@ -1,3 +1,7 @@
-## Hibernate
+## Requirements
+- User and developer documentation (Javadoc)
+- Installation, execution per use-case
 
-## R & R
+## Iteration1
+- Developer documentation, partially
+- Set-up and execution per the given use-uses
