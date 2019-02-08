@@ -10,6 +10,8 @@
 ## Overall architecture
 This application interacts with some external components; Java runtime environment, Spring framework with Tomcat as web server, and MySQL for DBMS. Hibernate is added from class clab is the useful development environment to satisfy the labs in class 
 
+![](https://github.com/danask/MIS/blob/master/project%20documentation/architecture.png)
+
 ## Specification
 -	Java runtime environment 1.8
 -	Spring framework 4: MVC2 (model-view-controller), Hibernate5 (using sessionFactory)
