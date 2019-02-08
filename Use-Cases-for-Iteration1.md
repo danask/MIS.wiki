@@ -65,5 +65,31 @@
 ## User Registeration
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/uc3.png)
 
+- Use case: Register to the MIS
+- Primary actor: General user
+- Goal in context: To register to the MIS when the user visits the MIS
+- Precondition: MIS has been installed properly and a user can access the correct URL
+- Trigger: In the login page, click ‘Sign up’ button
+- Scenario:
+1) User: type the MIS URL to access the system
+2) User: click ‘Sign up’ button under log in page
+3) User: input the user profile
+4) User: click ‘Submit’
+- Exceptions:
+1)	The server or database is not installed properly, then it shows error message when click the ‘Sign up’
+2)	Invalid ID, name and password are input in the registration form: ‘Submit’ doesn’t work.
+3)	Duplicate ID does not allow in the registration form: ‘Submit’ doesn’t work.
+- Priority: Essential, must be implemented before login
+- When available: In the first login page
+- Frequency of use: Once
+- Channel to actor: Via web browser
+- Secondary actors: User manager or Administrator
+- Channels to secondary actors: Support via email address
+-           Open issues:
+1)	Is there a way to change the user ID?
+2)	Should the administrator assign the role to users?
+3)	Is there a way to approve without user ID?
+
+
 ## Overall
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/usecase_all.png)
