@@ -24,9 +24,9 @@
 
 An application of movie information system or movie database (MIS or MDB). This web application is for customers who retrieve the movie information. Every feature is implemented by its specific role. This application is useful for people who want to systematically arrange the movie database with a role as well as people to enjoy watching the movies.
 
-##	Overview:
+##	Iteration1:
 
-This report provides the technical document of movie information system (MIS) for iteration1. This phase provides the layout design of project with diagram, a couple of module implementations, and hibernate in Spring framework. Based on Agile method, for better and improved UX/UI design and performance of the project, some requirements and features may be changeable in progress.
+This phase provides the layout design of project with diagram, a couple of module implementations, and hibernate in Spring framework. Based on Agile method, for better and improved UX/UI design and performance of the project, some requirements and features may be changeable in progress.
 
 ##	Group Dynamics
 
