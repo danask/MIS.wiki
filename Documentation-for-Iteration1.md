@@ -14,7 +14,7 @@ This application interacts with some external components; Java runtime environme
 
 ## Specification
 -	Java runtime environment 1.8
--	Spring framework 4: MVC2 (model-view-controller), Hibernate5 (using sessionFactory)
+-	Spring framework 4: MVC2 (model-view-controller), Hibernate5
 -	Web server: Apache Tomcat 8.5 
 -	MySQL5.7 with workbench
 -	Additional tools: JMeter, Junit, Jenkins, Selenium and so on
