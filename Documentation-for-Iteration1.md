@@ -6,6 +6,17 @@
 - Developer documentation, partially
 - Set-up and execution per the given use-uses
 
+
+## Overall architecture
+This application interacts with some external components; Java runtime environment, Spring framework with Tomcat as web server, and MySQL for DBMS. Hibernate is added from class clab is the useful development environment to satisfy the labs in class 
+
+## Specification
+-	Java runtime environment 1.8
+-	Spring framework 4: MVC2 (model-view-controller), Hibernate5 (using sessionFactory)
+-	Web server: Apache Tomcat 8.5 
+-	MySQL5.7 with workbench
+-	Additional tools: JMeter, Junit, Jenkins, Selenium and so on
+
 ## How to setup the environment and see the homepage
 
 There are several steps to set up the whole development environment. Here are the requirements.
