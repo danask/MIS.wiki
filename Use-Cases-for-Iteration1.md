@@ -5,7 +5,7 @@
 ## Iteration1
 - The two current use cases for this iteration: Login, User registration
 
-## Home page
+## Menu Home
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/uc1.png)
 
 - Use case: Menu bar and screen when user access to MIS. 
@@ -34,7 +34,33 @@
 3)	Can we access to login page any time?
 
 ## User Login
+
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/uc2.png)
+
+- Use case: Login the registered account information. 
+- Primary actor: Everyone
+- Goal in context: To login into the system.
+- Precondition: The account should be already registered. MIS has been installed properly and a user can access the correct URL
+- Trigger: In the main page, click ‘Login’ menu
+- Scenario:
+1) User: type the MIS URL to access the system
+2) User: log in the page (Already created accounts are only accessible to login)
+3) User: click ‘Login’ menu
+4) User: display the user id and password.
+- Exceptions:
+1)	The server or database is not installed properly, then it shows error message when click the ‘Sign in’.
+2)	If the username and password is incorrect then it will not allow to login.
+3)	Only registered users can be allowed to login.
+- Priority: Essential for registered users.
+- When available: In the home page.
+- Frequency of use: Only once it is possible to login the account.
+- Channel to actor: Via web browser
+- Secondary actors: Administrator
+- Channels to secondary actors: Support via email address
+- Open issues:
+1)	Is there a way to login again into the incorrect account with username and password?
+2)	Is there any way to logout from the system?
+3)	How many users can login at a time?
 
 ## User Registeration
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/uc3.png)
