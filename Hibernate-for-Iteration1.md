@@ -31,4 +31,6 @@ Instances of persistent classes that are not currently associated with a org.hib
 ### Extension Interfaces
 Hibernate offers a range of optional extension interfaces you can implement to customize the behavior of your persistence layer. See the API documentation for details.
 
-- This was refered from https://www.javacodegeeks.com/2017/06/hibernate-architecture-overview.html
+
+
+- This information was referenced from https://www.javacodegeeks.com/2017/06/hibernate-architecture-overview.html
