@@ -4,3 +4,5 @@
 ## Iteration1
 - Infrastructure layout
 - Entity, Boundary, Controller  per the given use-uses
+
+![ComponentDiagram](https://github.com/danask/MIS/blob/master/project%20documentation/ComponentDiagram.png)
