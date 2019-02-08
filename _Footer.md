@@ -1,1 +1,1 @@
-![](https://github.com/danask/MIS/blob/master/meeting%20minutes/Brainstorming_Whiteboard.jpg)
+img
