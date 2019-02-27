@@ -1,0 +1,1 @@
+[Meeting minutes](https://github.com/danask/MIS/tree/master/meeting%20minutes)
