@@ -5,7 +5,7 @@
 - Set-up and execution per the given use-uses: Login, User registration
 - Refer to the source codes
 
-## Spring Framework Hibernate (not SpringBoot JPA)
+## Spring Framework Hibernate (cf. SpringBoot JPA)
 
 ### SessionFactory (org.hibernate.SessionFactory)
 A thread-safe, immutable cache of compiled mappings for a single database. A factory for org.hibernate.Session instances. A client of org.hibernate.connection.ConnectionProvider. Optionally maintains a second level cache of data that is reusable between transactions at a process or cluster level.
