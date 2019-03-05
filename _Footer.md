@@ -1,1 +1,1 @@
-**All Copyright reserved CSIS3275 and MIS project**
+**Copyright All Reserved CSIS3275 and MIS project**
