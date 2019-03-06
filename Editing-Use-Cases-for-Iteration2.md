@@ -121,7 +121,7 @@
 3)	Does it allow more than one movie information to access at the same time? 
 
 ### Add new data to MIS 
-![](https://github.com/danask/MIS/blob/master/project%20documentation/UC_Movie_Create.png)
+![](https://github.com/danask/MIS/blob/master/project%20documentation/UC_Movie_Create.PNG)
 - Use case: Add data in the database
 - Primary actor: Database Administrator
 - Goal in context: To add data about a movie in the database using SQL
@@ -150,7 +150,7 @@
 3)	Is there a way to import the list of data?
 
 ### Delete a data to MIS 
-![](https://github.com/danask/MIS/blob/master/project%20documentation/UC_Movie_Delete.png)
+![](https://github.com/danask/MIS/blob/master/project%20documentation/UC_Movie_Delete.PNG)
 - Use case: Delete data from the database
 - Primary actor: Database Administrator
 - Goal in context: To delete data about a movie in the database using SQL
