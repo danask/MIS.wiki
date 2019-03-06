@@ -1,1 +1,1 @@
-[JavaDoc](https://github.com/danask/MIS/blob/master/doc/index.html)
+[JavaDoc](https://github.com/danask/MIS/blob/master/doc/)
