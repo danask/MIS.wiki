@@ -3,11 +3,11 @@
 - Diagram and descriptions
 
 ## Iteration2
-- The two current use cases for this iteration: Movie CRUD, Homepage
+- The two current use cases for this iteration: Movie List, Create, Update, Delete, Homepage
 
 ## Menu Home
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/uc1.png)
-
+![](https://github.com/danask/MIS/blob/master/project%20documentation/Cap_Home.PNG)
 - Use case: Menu bar and screen when user access to MIS. 
 - Primary actor: Everyone
 - Goal in context: To display the first page with navigation menu.
