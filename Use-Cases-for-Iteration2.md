@@ -91,34 +91,7 @@
 3)	Is there a way to approve without user ID?
 
 
-## Overall
-![](https://github.com/danask/MIS/blob/master/project%20documentation/usecase_all.png)
-### Search database
-- Use case: Search the movie information from the registered account. 
-- Primary actor: Only the logged users can search the information.
-- Goal in context: To get the information about the movie.
-- Precondition: The account should be logged in. MIS has been installed properly and a user can access the correct URL
-- Trigger: In the main page, click ‘Search’ menu
-- Scenario:
-1) User: type the MIS URL to access the system
-2) User: Login into the account.
-3) User: click ‘Search’ menu
-4) User: Search the information (Only the logged users can access the information)
-5) User: display the whole information about the movie.
-- Exceptions:
-1)	The server or database is not installed properly, then it shows error message when click the ‘Sign in’.
-2)	If the account is not login it will not allow to search the information.
-3)	If there will be no information in the movie database, then the user cannot see any of the results.
-- Priority: Essential for logged users.
-- When available: After login the page, user can only access the ‘search’ button.
-- Frequency of use: Only accessible when the user will enter into the textbox.
-- Channel to actor: Via web browser
-- Secondary actors: Administrator
-- Channels to secondary actors: Support via email address
-- Open issues:
-1)	How can the user access the information about movie database if he adds wrong characters in search textbox?
-2)	Is there any way to download the movie information?
-3)	Does it allow more than one movie information to access at the same time? 
+
 
 ### Add new data to MIS 
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/UC_Movie_Create.PNG)
@@ -258,3 +231,34 @@
 1)	Is there a way to add more roles for users?
 2)	Can the administrator only access this menu? 
 3)	How many users can assign at a time?
+
+### Search database
+- Use case: Search the movie information from the registered account. 
+- Primary actor: Only the logged users can search the information.
+- Goal in context: To get the information about the movie.
+- Precondition: The account should be logged in. MIS has been installed properly and a user can access the correct URL
+- Trigger: In the main page, click ‘Search’ menu
+- Scenario:
+1) User: type the MIS URL to access the system
+2) User: Login into the account.
+3) User: click ‘Search’ menu
+4) User: Search the information (Only the logged users can access the information)
+5) User: display the whole information about the movie.
+- Exceptions:
+1)	The server or database is not installed properly, then it shows error message when click the ‘Sign in’.
+2)	If the account is not login it will not allow to search the information.
+3)	If there will be no information in the movie database, then the user cannot see any of the results.
+- Priority: Essential for logged users.
+- When available: After login the page, user can only access the ‘search’ button.
+- Frequency of use: Only accessible when the user will enter into the textbox.
+- Channel to actor: Via web browser
+- Secondary actors: Administrator
+- Channels to secondary actors: Support via email address
+- Open issues:
+1)	How can the user access the information about movie database if he adds wrong characters in search textbox?
+2)	Is there any way to download the movie information?
+3)	Does it allow more than one movie information to access at the same time? 
+
+
+## Overall
+![](https://github.com/danask/MIS/blob/master/project%20documentation/usecase_all.png)
