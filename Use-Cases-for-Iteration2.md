@@ -91,9 +91,35 @@
 3)	Is there a way to approve without user ID?
 
 
+##	List up movies 
+![](https://github.com/danask/MIS/blob/master/project%20documentation/UC_Movie_Read.PNG)
+- Use case: Display movie list which registered in the database
+- Primary actor: Movie database manager
+- Goal in context: To show what movies exist and verify the current status
+- Precondition: Movie database manager account. MIS has been installed properly and a user can access the correct URL
+- Trigger: In the main page, click ‘User’ menu
+- Scenario:
+1) Database Administrator: type the MIS URL to access the system
+2) Database Administrator: Log in from the main page 
+3) Database Administrator: click ‘Movie List’ menu
+4) Database Administrator: display the list of users with status
+- Exceptions:
+1)	The server or database is not installed properly, then it shows error message when click the ‘Sign up’.
+2)	This function only is implemented by Movie database manager or administrator.
+3)	If there is no movie to register, it will only show movie database manager and administrator.
+4)	The list displays a page with the limits of account up to maximum 20.
+- Priority: Essential for movie database manager to check and manage the current users
+- When available: In the menu bar of the main page
+- Frequency of use: Whenever click the ‘Movie List’ menu
+- Channel to actor: Via web browser
+- Secondary actors: Administrator
+- Channels to secondary actors: Support via email address
+- Open issues:
+1)	Is there a way to show the movielist by order?
+2)	Should the mvie database manager (including administrator) access this menu? 
+3)	How many movies can display a page?
 
-
-### Add new data to MIS 
+## Add new movie data to MIS 
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/UC_Movie_Create.PNG)
 - Use case: Add data in the database
 - Primary actor: Database Administrator
@@ -103,7 +129,7 @@
 - Scenario: 
 1) Database Administrator: type the MIS URL to access the system
 2) Database Administrator: Log in from the main page 
-3) Database Administrator: click ‘Database’ menu
+3) Database Administrator: click ‘Movie List’ menu
 4) Database Administrator: click ‘Add’ Button
 5) Database Administrator: input the data for the movies into database
 - Exceptions:
@@ -113,7 +139,7 @@
 
 - Priority: Optional, initially there can be no data, but DBA can add more data. 
 - When available: After login the page, in the database tab from the navigation bar.
-- Frequency of use: Whenever choose ‘Database’ and click ‘Add’ button
+- Frequency of use: Whenever choose ‘Movie Registration’ and click ‘Save’ button
 - Channel to actor: Via web browser or MySQL
 - Secondary actors: Administrator.
 - Channels to secondary actors: Support via email address
@@ -122,7 +148,36 @@
 2)	Is there a way to add data via the MySQL directly?
 3)	Is there a way to import the list of data?
 
-### Delete a data to MIS 
+## Update a movie data to MIS 
+![](https://github.com/danask/MIS/blob/master/project%20documentation/UC_Movie_Update.PNG)
+- Use case: Update data in the database
+- Primary actor: Database Administrator
+- Goal in context: To update data about a movie in the database using SQL
+- Precondition: Database Administrator account is needed. MIS has been installed properly and a user can access the correct URL
+- Trigger: Click the database tab from the navigation bar
+- Scenario: 
+1) Database Administrator: type the MIS URL to access the system
+2) Database Administrator: Log in from the main page 
+3) Database Administrator: click ‘Movie List’ menu
+4) Database Administrator: click ‘Edit’ Button
+5) Database Administrator: input the data for the movies into database
+- Exceptions:
+1)	The server or database is not installed properly, then it shows error message when click the ‘Sign in’.
+2)	This function only is implemented by database administrator.
+3)	Only one movie data can be entered at one time. 
+
+- Priority: Optional, initially there can be no data, but DBA can add more data. 
+- When available: After login the page, in the database tab from the navigation bar.
+- Frequency of use: Whenever choose ‘Database’ and click ‘Edit’ button
+- Channel to actor: Via web browser or MySQL
+- Secondary actors: Administrator.
+- Channels to secondary actors: Support via email address
+           Open issues:
+1)	Is there a way to add the plenty of data at the same time?
+2)	Is there a way to add data via the MySQL directly?
+3)	Is there a way to import the list of data?
+
+## Delete a movie data to MIS 
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/UC_Movie_Delete.PNG)
 - Use case: Delete data from the database
 - Primary actor: Database Administrator
@@ -132,7 +187,7 @@
 - Scenario:
 1) Database Administrator: type the MIS URL to access the system
 2) Database Administrator: Log in from the main page 
-3) Database Administrator: click ‘Database’ menu
+3) Database Administrator: click ‘Movie List’ menu
 4) Database Administrator: click ‘Delete’ Button
 5) Database Administrator: delete data for movies from the database
 - Exceptions:
