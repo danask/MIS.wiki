@@ -3,7 +3,7 @@
 - Diagram and descriptions
 
 ## Iteration2
-- The two current use cases for this iteration: Movie List, Create, Update, Delete, Homepage
+- The two current use cases for this iteration: Movie List, Create, Update, Delete, Homepage, Logout
 
 ## Menu Home
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/uc1.png)
