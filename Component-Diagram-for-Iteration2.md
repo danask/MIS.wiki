@@ -6,7 +6,7 @@
 - Entity, Boundary, Controller  per the given use-uses
 
 ### User management
-![ComponentDiagram](https://github.com/danask/MIS/blob/master/project%20documentation/User_Component.PNG)
+![ComponentDiagram](https://github.com/danask/MIS/blob/master/project%20documentation/ComponentDiagram.png)
 ### Movie management
 ![ComponentDiagram](https://github.com/danask/MIS/blob/master/project%20documentation/Movie_Component.PNG)
 ### Overall layout
