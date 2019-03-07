@@ -139,7 +139,7 @@
 
 - Priority: Optional, initially there can be no data, but DBA can add more data. 
 - When available: After login the page, in the database tab from the navigation bar.
-- Frequency of use: Whenever choose ‘Movie Registration’ and click ‘Save’ button
+- Frequency of use: Whenever choose ‘Movie Database’ and click ‘Save’ button
 - Channel to actor: Via web browser or MySQL
 - Secondary actors: Administrator.
 - Channels to secondary actors: Support via email address
