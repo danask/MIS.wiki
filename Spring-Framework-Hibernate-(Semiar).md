@@ -2,7 +2,7 @@
 - Hibernate or JDBC, separation fo controller, and boundary classes
 
 ## Iteration1
-- Set-up and execution per the given use-uses: Login, User registration
+- Set-up and execution per the given use-uses: Login, User registration, Movie List, Create, Update, Delete
 - Refer to the source codes
 
 ## Spring Framework Hibernate (cf. SpringBoot JPA)
