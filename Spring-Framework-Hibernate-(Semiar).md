@@ -1,7 +1,7 @@
 ## Requirements
 - Hibernate or JDBC, separation fo controller, and boundary classes
 
-## Iteration1
+## Iteration1,2
 - Set-up and execution per the given use-uses: Login, User registration, Movie List, Create, Update, Delete
 - Refer to the source codes
 
