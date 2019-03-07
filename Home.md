@@ -23,7 +23,7 @@
 
 ##	Introduction of MIS
 
-An application of movie information system or movie database (MIS or MDB). This web application is for customers who retrieve the movie information. Every feature is implemented by its specific role. This application is useful for people who want to systematically arrange the movie database with a role as well as people to enjoy watching the movies.
+A film information system or film database (MIS or MDB) application. This web application is intended for clients who retrieve information about the film. By its specific role, each feature is implemented. A film information system or film database (MIS or MDB) application. This web application is intended for clients who retrieve information about the film. By its specific role, each feature is implemented.
 
 ##	Iteration1:
 
