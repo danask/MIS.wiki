@@ -19,7 +19,7 @@ This application interacts with some external components; Java runtime environme
 -	MySQL5.7 with workbench
 -	Additional tools: JMeter, Junit, Jenkins, Selenium and so on
 
-## How to setup the environment and see the homepage
+## How to setup the environment, see the homepage, and insert movie information
 
 There are several steps to set up the whole development environment. Here are the requirements.
 - Step1. Install JDK 1.8 or higher in your pc.
@@ -31,6 +31,9 @@ There are several steps to set up the whole development environment. Here are th
 - Step7. If you do not have DBMS such as MySQL, it shows up the error. It is time to make setting for database link. Just make sure the user id/password and database name.
 - Step8. Everything is properly installed, then the project shows the first page in Chrome. http://localhost:8080/
 - Step9. In the first page, try to click user registration and then you can login the system properly.
+- Step10. Login with your account.
+- Step11. Go to the movie database and register a data
+- Step12. You can see the list of the movie which you have inserted in the movie list menu.
 
 ## Java Documentation
 [JavaDoc](https://github.com/danask/MIS/blob/master/doc/)
