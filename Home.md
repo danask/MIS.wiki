@@ -31,11 +31,25 @@ This phase provides the layout design of project with diagram, a couple of modul
 
 ###	Group Dynamics
 
--	Seongku (Daniel) Ahn: planning in Github, building the environment with login
+-	Seongku (Daniel) Ahn: planning in Github, building the environment with login, and code review as a leader
 -	Ankit Chutani: documentation, ddl for database, and test the modules
 -	Twinklepreet Kaur: documentation, test, and implementation of user registration 
 
 ###	Scope of iteration1
 -	Product and features: welcome home page with menu, login, and user registration with Hibernate in SpringMVC
+-	Documentation: detailed use cases, CRC cards, metrics and measurement, component diagram, Hibernate for persistence layer, and Github for the planning, defects, and issue tracking
+
+##	Iteration2:
+
+This phase provides the layout design of project with diagram, a couple of module implementations, and hibernate in Spring framework. Based on Agile method, for better and improved UX/UI design and performance of the project, some requirements and features may be changeable in progress.
+
+###	Group Dynamics
+
+-	Seongku (Daniel) Ahn: planning in Github, homepage GUI renewal, and code review as a leader
+-	Ankit Chutani: documentation, implementation for movie database (CRUD)
+-	Twinklepreet Kaur: documentation, test, and implementation of user list
+
+###	Scope of iteration2
+-	Product and features: movie list, movie registration, user list with Hibernate in SpringMVC
 -	Documentation: detailed use cases, CRC cards, metrics and measurement, component diagram, Hibernate for persistence layer, and Github for the planning, defects, and issue tracking
 
