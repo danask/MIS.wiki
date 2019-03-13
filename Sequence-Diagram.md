@@ -10,6 +10,9 @@ Movie List, Create, Update, Delete, Homepage, Logout
 ### User Login
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/SequenceDiagram_UserLogin.JPG)
 
+### User Logout
+![](https://github.com/danask/MIS/blob/master/project%20documentation/SequenceDiagram_UserOut.JPG)
+
 ### User Registration
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/SequenceDiagram_UserReg.JPG)
 
@@ -27,3 +30,4 @@ Movie List, Create, Update, Delete, Homepage, Logout
 
 ### Movie Delete
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/SequenceDiagram_MovieDel.JPG)
+
