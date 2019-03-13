@@ -3,7 +3,8 @@
 sure to properly identify the appropriate classes. 
 
 ## Iteration2
-- The diagrams for this iteration: Login, User registration/list/update/delete, Movie create/list/update/delete
+- The diagrams for this iteration: Login, User registration, list, update, delete
+Movie List, Create, Update, Delete, Homepage, Logout
 
 ## Sequence Diagram
 ### User Login
