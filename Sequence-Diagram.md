@@ -1,5 +1,6 @@
 ## Requirements
-- Full sequence diagrams with detailed specifications
+- Sequence Diagrams for the use cases for Iteration #1 and Iteration #2 (a total of four) for your application. Be
+sure to properly identify the appropriate classes. 
 
 ## Iteration2
 - The diagrams for this iteration: Login, User registration/list/update/delete, Movie create/list/update/delete
