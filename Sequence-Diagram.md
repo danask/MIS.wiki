@@ -28,5 +28,5 @@ Movie List, Create, Update, Delete, Homepage, Logout
 ### Movie Delete
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/SequenceDiagram_MovieDel.JPG)
 
-### User Logout
+### Home and User Logout
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/SequenceDiagram_UserOut.JPG)
