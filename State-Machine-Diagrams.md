@@ -10,6 +10,7 @@ The diagrams for this iteration:
 ## State Machine Diagram
 
 ### User management
+https://github.com/danask/MIS/blob/master/project%20documentation/StateMachineDiagram_UserMgr.JPG
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/StateMachineDiagram_UserMgr.JPG
 
 ### Movie database management
