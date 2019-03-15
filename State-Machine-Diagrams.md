@@ -3,17 +3,17 @@
 
 ## Iteration1,2
 The diagrams for this iteration: 
-- Admin: role management(Daniel)
 - User Manager: User management (Twinkle)
 - Movie Manager: Movie database management (Ankit)
+- Admin: role management(Daniel)
 
 ## State Machine Diagram
 
-### User management
+### User manager
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/StateMachineDiagram_UserMgr.JPG)
 
-### Movie database management
+### Movie database manager
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/StateMachineDiagram_MovieMgr.JPG)
 
-### Role management
+### Administrator
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/StateMachineDiagram_RoleMgr.JPG)
