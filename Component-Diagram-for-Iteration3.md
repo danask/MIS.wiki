@@ -6,7 +6,7 @@
 - Entity, Boundary, Controller  per the given use-uses
 
 ### Role management
-![ComponentDiagram](https://github.com/danask/MIS/blob/master/project%20documentation/ComponentDiagram_Role.JPG)
+![ComponentDiagram](https://github.com/danask/MIS/blob/master/project%20documentation/ComponentDiagram_Role2.JPG)
 ### User management
 ![ComponentDiagram](https://github.com/danask/MIS/blob/master/project%20documentation/ComponentDiagram_User.JPG)
 ### Movie management (added movie search)
