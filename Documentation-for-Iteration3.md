@@ -3,8 +3,8 @@
 - Installation, execution per use-case
 
 ## Iteration3
-- Developer documentation, partially
-- Set-up and execution per the given use-uses
+- Updated the Java developer documentation
+- Updated set-up and execution per the given use-uses
 
 ## Overall architecture
 This application interacts with some external components; Java runtime environment, Spring framework with Tomcat as web server, and MySQL for DBMS. Hibernate is a useful development environment to satisfy the labs in class 
@@ -34,6 +34,12 @@ There are several steps to set up the whole development environment. Here are th
 - Step10. Login with your account.
 - Step11. Go to the movie database and register a data
 - Step12. You can see the list of the movie which you have inserted in the movie list menu.
+- Step13. After register some movies data with a user who has a movie database administrator role, try to search with keywords like movie title and artists.
+- Step14. The result shows the currently updated database based information.
+- Step15. Log in with a user admin role.
+- Step16. You can see the Admin menu and assign the right role to users.
+- Step17. After assigning with the proper role such as User manager, Guest, Movie Administrator, and Administrator and log in again.
+- Step18. Check whether the menu which you can access is different as the permission of the user.
 
 ## Java Documentation
 [JavaDoc](https://github.com/danask/MIS/blob/master/doc/)
