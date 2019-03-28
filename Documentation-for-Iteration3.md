@@ -17,7 +17,7 @@ This application interacts with some external components; Java runtime environme
 -	UI framework: BootStrap 3.4
 -	Web server: Apache Tomcat 8.5 
 -	MySQL5.7 with workbench
--	Additional tools: JMeter, Junit, Jenkins, Selenium and so on
+-	Additional tools: JMeter, JUnit, Jenkins, BlazeMeter (instead of Selenium) and so on
 
 ## How to setup the environment, see the homepage, insert movie information, login with role
 
