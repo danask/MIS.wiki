@@ -207,6 +207,7 @@
 3)	Is there a way to back up or roll back the data?
  
 ###	List up users 
+![](https://github.com/danask/MIS/blob/master/project%20documentation/UC_UserList.JPG)
 - Use case: Display user list which registered in the database
 - Primary actor: User manager
 - Goal in context: To show what users exist and verify the current status
@@ -234,6 +235,7 @@
 3)	How many users can display a page?
 
 ###	Remove a user 
+![](https://github.com/danask/MIS/blob/master/project%20documentation/UC_UserDelete.JPG)
 - Use case: Remove a user which registered in the database
 - Primary actor: User manager
 - Goal in context: To remove a user from the database
