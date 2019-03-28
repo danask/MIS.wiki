@@ -19,7 +19,7 @@ This application interacts with some external components; Java runtime environme
 -	MySQL5.7 with workbench
 -	Additional tools: JMeter, Junit, Jenkins, Selenium and so on
 
-## How to setup the environment, see the homepage, and insert movie information
+## How to setup the environment, see the homepage, insert movie information, login with role
 
 There are several steps to set up the whole development environment. Here are the requirements.
 - Step1. Install JDK 1.8 or higher in your pc.
