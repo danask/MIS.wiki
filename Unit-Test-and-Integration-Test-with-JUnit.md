@@ -2,7 +2,7 @@
 - Test before the official release with JUnit
 - Full evaluation with sample values for regression test
 
-## Iteration3: test plan
+## Iteration3: Test plan
 - User and role class testing to verify CRUD of user service 
   - Login validation
   - Add a number of users
