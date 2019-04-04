@@ -63,7 +63,7 @@ This phase provides the layout design of project with diagram, a couple of modul
 -	Ankit Chutani: documentation, implementation for movie search
 -	Twinklepreet Kaur: documentation, test, and debugging
 
-###	Scope of iteration2
+###	Scope of iteration3
 -	Product and features: movie search and role management with JUnit in SpringMVC
 -	Documentation: detailed use cases, CRC cards, metrics and measurement, component/sequence diagram, Hibernate for persistence layer, unit test with JUnit and Github for the planning, defects, and issue tracking
 
