@@ -11,7 +11,7 @@
 ### Login to Movie Search
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/%5BJMeter%5D%20Login_to_Search.JPG)
 
-### Login to Movie Search
+### Role change test by admin
 ![](https://github.com/danask/MIS/blob/master/project%20documentation/%5BJMeter%5D%20Role_Change.JPG)
 
 ### Movie create and check the list
